@@ -19,7 +19,7 @@ Projekt w ramach zadania rekrutacyjnego, integrujący dane finansowe z box offic
 
 
 # Struktura projektu
-
+```
 ├── data/
 │   ├── input/              # Surowe pliki wejściowe
 │   ├── model_files/        # Tabele Fact i Dim 
@@ -39,7 +39,7 @@ Projekt w ramach zadania rekrutacyjnego, integrujący dane finansowe z box offic
 ├── pyproject.toml          # Konfiguracja zależności i projektu (Poetry)
 ├── poetry.lock             # Zamrożone wersje bibliotek 
 ├── .gitignore              # Pliki ignorowane przez Git
-
+```
 
 # Model Danych (Star Schema)
 
@@ -79,6 +79,7 @@ Aby uzyskać już w pierwszej iteracji 1.000 zapytań najważniejsze informacje,
 2. Transformatory umożliwiają automatyczne czyszczenie danych - ujednolicanie systemu ocen, obsługiwanie formatu dat, obsługiwanie snake_case'a oraz sprawdzanie nulli.
 
 3. Dashboard skupia się na analizie generowanego przez wyszukiwane filmy/rok produkcji filmu produkcje. 
+<img width="1876" height="793" alt="image" src="https://github.com/user-attachments/assets/b16477cb-52e4-48e3-9680-e1416a53015d" />
 
 
 Joanna Chołołowicz
